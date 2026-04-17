@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"/c/Users/tomok/Claude Project/document-monster-engine/docs\")",
+      "Bash(mkdir -p \"/c/Users/tomok/Claude Project/document-monster-engine/fixtures/input\")",
+      "Bash(mkdir -p \"/c/Users/tomok/Claude Project/document-monster-engine/fixtures/expected\")",
+      "Bash(npm install *)",
+      "Bash(npm run *)"
+    ]
+  }
+}

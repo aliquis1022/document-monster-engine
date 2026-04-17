@@ -1,0 +1,11 @@
+{
+  "_comment": "Expected segmentation summary for simple-contract.txt",
+  "articleCount": 13,
+  "articleLabels": [
+    "第1条", "第2条", "第3条", "第4条", "第5条", "第6条",
+    "第7条", "第8条", "第9条", "第10条", "第11条", "第12条", "第13条"
+  ],
+  "hasArticles": true,
+  "firstArticleLabel": "第1条",
+  "lastArticleLabel": "第13条"
+}
